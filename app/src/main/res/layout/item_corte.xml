@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    style="@style/Josma.Card"> <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="12dp">
+
+        <ImageView
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/ic_cash"
+            app:tint="@color/primary"
+            android:background="@drawable/bg_circle_gray_light"
+            android:padding="8dp"
+            android:layout_marginEnd="12dp"/>
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvFechaCorte"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2024-01-01"
+                style="@style/Josma.Text.Title"
+                android:textSize="16sp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Fecha de cierre"
+                style="@style/Josma.Text.Meta"
+                android:textSize="10sp"/>
+        </LinearLayout>
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/tvTurno"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MATUTINO"
+            android:textColor="@color/white"
+            app:chipBackgroundColor="@color/secondary"
+            app:chipMinHeight="28dp"
+            android:clickable="false"/>
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#E9ECEF"
+        android:layout_marginBottom="12dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:baselineAligned="false">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="VENTAS REPORTADAS"
+                style="@style/Josma.Text.Meta"
+                android:textSize="10sp"
+                android:textAllCaps="true"/>
+
+            <TextView
+                android:id="@+id/tvTotalVentas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="$1,500.00"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/success"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="end">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DIFERENCIA"
+                style="@style/Josma.Text.Meta"
+                android:textSize="10sp"
+                android:textAllCaps="true"/>
+
+            <TextView
+                android:id="@+id/tvDiferencia"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="-$50.00"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/danger"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
+</com.google.android.material.card.MaterialCardView>

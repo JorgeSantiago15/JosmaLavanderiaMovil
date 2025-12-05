@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors (Josma Lavandería / Bootstrap 5 Identity) -->
+    <color name="primary">#0D6EFD</color>      <!-- Azul Institucional -->
+    <color name="primary_variant">#0a58ca</color> <!-- Un tono más oscuro para status bar -->
+    <color name="secondary">#6C757D</color>
+    <color name="text_primary">#212529</color> <!-- Gris Acciones neutras -->
+
+    <!-- Semantic Colors (Estados) -->
+    <color name="success">#198754</color>      <!-- Verde -->
+    <color name="warning">#FFC107</color>      <!-- Amarillo -->
+    <color name="danger">#DC3545</color>       <!-- Rojo Urgencia -->
+
+    <!-- Backgrounds & Surface -->
+    <color name="background">#F8F9FA</color>   <!-- Gris muy claro (Fondo de pantallas) -->
+    <color name="surface">#FFFFFF</color>      <!-- Blanco puro (Cards) -->
+
+    <!-- Typography Colors -->
+    <color name="text_title">#212529</color>   <!-- Gris muy oscuro (Casi negro) -->
+    <color name="text_body">#212529</color>
+    <color name="text_secondary">#6C757D</color> <!-- Metadata -->
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_on_warning">#000000</color> <!-- Contraste para amarillo -->
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
